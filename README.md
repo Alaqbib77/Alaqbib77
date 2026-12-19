@@ -1,16 +1,18 @@
-## Hi there 👋
+## About Me
 
-<!--
-**Alaqbib77/Alaqbib77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student. I'm interested in robotics, AI, machine learning, and embedded systems.
 
-Here are some ideas to get you started:
+I enjoy building projects that involve both hardware and software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- **Languages:** Python, C, C++, Java
+- **Tools:** Raspberry Pi, Arduino, OpenCV, Linux, Git
+- **Other:** Machine Learning, Embedded Systems, Computer Vision
+
+## Projects
+
+- Phishing Email Detection
+- Phishing URL Detection System
+- Robotic Arm — Senior Design
+- Smart Sand Table - Junior Design 
