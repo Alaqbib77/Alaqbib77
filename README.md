@@ -14,5 +14,5 @@ I enjoy building projects that involve both hardware and software.
 
 - Phishing Email Detection
 - Phishing URL Detection System
-- Robotic Arm — Senior Design
+- Robotic Arm - Senior Design
 - Smart Sand Table - Junior Design 
