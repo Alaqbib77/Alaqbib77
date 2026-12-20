@@ -21,9 +21,9 @@ I'm interested in robotics, AI, machine learning, and embedded systems. I enjoy 
 
 ## ✧ Featured Projects
 
-- **[Smart Sand Table](https://github.com/YOUR-USERNAME/smart-sand-table)** — Robotics and automation project using stepper motors and programmed drawing paths.
-- **[Phishing Email Detection](https://github.com/YOUR-USERNAME/phishing-email-detection)** — Machine learning model using TF-IDF and logistic regression.
-- **[Phishing URL Detection System](https://github.com/YOUR-USERNAME/phishing-url-detection-system)** — Chrome extension that analyzes URL phishing risks.
+- **[Smart Sand Table](https://github.com/Alaqbib77/smart-sand-table)** — Robotics and automation project using stepper motors and programmed drawing paths.
+- **[Phishing Email Detection](https://github.com/Alaqbib77/phishing-email-detection)** — Machine learning model using TF-IDF and logistic regression.
+- **[Phishing URL Detection System](https://github.com/Alaqbib77/phishing-url-detection-system)** — Chrome extension that analyzes URL phishing risks.
 
 ## ⚙ Tech Stack
 
@@ -38,7 +38,4 @@ I'm interested in robotics, AI, machine learning, and embedded systems. I enjoy 
 - Working on a robotic arm that uses computer vision for object detection and pick-and-place tasks.
 - Exploring more projects involving robotics, AI, and embedded systems.
 
-## ✉ Let's Connect
 
-- **LinkedIn:** Add your LinkedIn link
-- **Email:** Add your professional contact email
